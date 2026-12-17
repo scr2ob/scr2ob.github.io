@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骑兵营社保二区_社保办理服务指南_居民参保咨询中心</title>
+<meta name="description" content="骑兵营社保二区官方服务页面，提供社保参保登记、缴费查询、关系转移、待遇认证等办事指南与政策解读，助力居民高效便捷办理各项社保业务。">
+<meta name="keywords" content="骑兵营社保二区,社保办理,参保登记,社保缴费,社保转移,待遇认证">
+<meta name="author" content="骑兵营社保二区">
+<meta property="og:title" content="骑兵营社保二区_社保办理服务指南_居民参保咨询中心">
+<meta property="og:description" content="骑兵营社保二区官方服务页面，提供社保参保登记、缴费查询、关系转移、待遇认证等办事指南与政策解读。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.qibingying-sb2.cn/">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2a6f97;
+  --accent:#e0a458;
+  --accent-2:#c47f2c;
+  --ink:#1b2430;
+  --ink-2:#3b4757;
+  --muted:#65758a;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f7a5a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1160px,92%);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(42,111,151,.10);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:40px;border-radius:10px;font-size:1.15rem;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(125deg,#173e63 0%,var(--brand) 45%,var(--brand-2) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,164,88,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 3.5rem;
+}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{margin-bottom:.7rem}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:#e6eef6;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:2px solid transparent;transition:.2s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a05}
+.btn-primary:hover{background:#f0b96f;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.5rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;margin-bottom:.9rem;font-size:1.05rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.94rem;color:#e8f0f7}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li b{color:var(--accent);font-weight:700}
+
+/* Stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* Sections */
+.section{padding:3.5rem 0}
+.section.alt{background:#fff}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Filters */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.5rem;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(42,111,151,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards grid */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4e4}
+.card-media{position:relative;aspect-ratio:16/9;background:#e9eff6;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,78,121,.92);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin-bottom:1rem}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.85rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;transition:.18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdeaea;border-color:#e6a7a7;color:#b13b3b}
+.mini-btn.saved{background:#eaf6ef;border-color:#9fd0b7;color:var(--ok)}
+.card-meta{font-size:.8rem;color:var(--muted);margin-left:auto}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.5rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin-top:.9rem;font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{
+  position:relative;padding-left:1.9rem;margin-bottom:.75rem;color:var(--ink-2);font-size:.95rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.35rem;height:1.35rem;border-radius:50%;
+  background:rgba(31,122,90,.12);color:var(--ok);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q .icon{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:rgba(31,78,121,.10);
+  color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .25s ease;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Notice / news list */
+.news-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{border-color:#c3d4e4;box-shadow:0 4px 14px rgba(31,78,121,.08)}
+.news-date{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:10px;text-align:center;padding:.35rem .65rem;min-width:62px;
+}
+.news-date b{display:block;font-size:1.05rem;line-height:1.1}
+.news-date span{font-size:.72rem;opacity:.9}
+.news-item h3{font-size:.98rem;margin:0 0 .15rem}
+.news-item p{font-size:.85rem;color:var(--muted);margin:0}
+.news-item .copy-btn{white-space:nowrap}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#173e63,var(--brand-2));color:#fff;
+  border-radius:var(--radius);padding:2.4rem 2rem;text-align:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dde9f3;max-width:44em;margin:0 auto 1.4rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.25s ease;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,25,38,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:210;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal-close{
+  float:right;border:0;background:#eef3f8;color:var(--ink-2);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* Footer */
+.site-footer{background:#152a3d;color:#c7d5e2;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c7d5e2;font-size:.9rem}
+.site-footer a:hover{color:var(--accent);text-decoration:none}
+.site-footer p{font-size:.9rem;color:#a9bccd;margin:0 0 .6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8fa5b8;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s ease;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;box-shadow:0 12px 24px rgba(31,78,121,.10);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem}
+  .nav a{padding:.75rem .9rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:1.2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .news-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .news-item .copy-btn{grid-column:1/-1;justify-self:start}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"GovernmentService",
+  "name":"骑兵营社保二区",
+  "alternateName":"骑兵营社保二区参保服务窗口",
+  "description":"骑兵营社保二区为辖区居民提供参保登记、缴费查询、关系转移、待遇认证与政策咨询等社保服务。",
+  "url":"https://www.qibingying-sb2.cn/",
+  "areaServed":{
+    "@type":"AdministrativeArea",
+    "name":"骑兵营社区及周边片区"
+  },
+  "availableChannel":{
+    "@type":"ServiceChannel",
+    "servicePhone":"400-800-6210",
+    "serviceType":"现场办理、线上咨询"
+  },
+  "officialSite":{
+    "@type":"WebSite",
+    "name":"骑兵营社保二区官网",
+    "url":"https://www.qibingying-sb2.cn/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">社</span>
+      骑兵营社保二区
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#services">办事服务</a></li>
+        <li><a href="#process">办理流程</a></li>
+        <li><a href="#policy">政策解读</a></li>
+        <li><a href="#news">服务动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">骑兵营社保二区 · 便民服务窗口</span>
+        <h1>骑兵营社保二区，让每一份<span>参保权益</span>都清晰可见</h1>
+        <p class="lead">骑兵营社保二区面向辖区居民、个体工商户与灵活就业人员，提供参保登记、日常缴费、关系转移、待遇资格认证与社保政策咨询等一站式服务。我们把流程讲透、把材料列清、把时间说准，让办事不再来回跑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看办事服务</a>
+          <a class="btn btn-ghost" href="#process">了解办理流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="服务事项速览">
+        <h3>今日窗口服务速览</h3>
+        <ul>
+          <li><span>参保登记受理</span><b>开放中</b></li>
+          <li><span>缴费基数调整</span><b>可办理</b></li>
+          <li><span>待遇资格认证</span><b>全年受理</b></li>
+          <li><span>关系转移接续</span><b>需预约</b></li>
+          <li><span>政策咨询热线</span><b>400-800-6210</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="服务数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>12</b><span>项高频社保业务</span></div>
+      <div class="stat"><b>6.8万</b><span>累计服务人次</span></div>
+      <div class="stat"><b>98.6%</b><span>一次办结率</span></div>
+      <div class="stat"><b>3.5天</b><span>平均办结时效</span></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">办事服务</span>
+        <h2>骑兵营社保二区高频业务一览</h2>
+        <p>下面整理了居民最常咨询、最常办理的社保服务事项。你可以通过关键词筛选或直接搜索，快速定位到 нужного 事项，查看材料清单与办理要点。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索社保服务</label>
+          <input id="searchInput" type="search" placeholder="搜索：参保登记、缴费、转移、待遇认证…" autocomplete="off">
+          <button class="mini-btn" id="clearSearch" type="button">清空</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="服务分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="参保" type="button">参保登记</button>
+          <button class="chip" data-cat="缴费" type="button">缴费查询</button>
+          <button class="chip" data-cat="转移" type="button">关系转移</button>
+          <button class="chip" data-cat="待遇" type="button">待遇认证</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="参保" data-keywords="参保登记 新增 居民 灵活就业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=70" alt="骑兵营社保二区参保登记窗口工作人员为居民办理登记手续" loading="lazy">
+            <span class="tag">参保登记</span>
+          </div>
+          <div class="card-body">
+            <h3>城乡居民参保登记</h3>
+            <p>首次参保、信息变更、居民转职工参保均在骑兵营社保二区受理，现场核验身份信息后即可完成建档。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="126">👍 有用 <span>126</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <span class="card-meta">材料 3 项</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="缴费" data-keywords="缴费 查询 基数 明细 补缴">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="居民在骑兵营社保二区自助终端查询社保缴费明细" loading="lazy">
+            <span class="tag">缴费查询</span>
+          </div>
+          <div class="card-body">
+            <h3>社保缴费明细查询</h3>
+            <p>支持本人缴费基数、缴费月份、个人账户累计额查询与打印，可现场出具带章的缴费证明。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="98">👍 有用 <span>98</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <span class="card-meta">即时办结</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="转移" data-keywords="关系转移 跨省 接续 异地">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="骑兵营社保二区工作人员指导居民办理社保关系转移接续" loading="lazy">
+            <span class="tag">关系转移</span>
+          </div>
+          <div class="card-body">
+            <h3>社保关系转移接续</h3>
+            <p>跨地区就业、返乡落户人员可申请养老保险与医疗保险关系接续，骑兵营社保二区提供全程进度跟踪。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="74">👍 有用 <span>74</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <span class="card-meta">约 15 个工作日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="待遇" data-keywords="待遇资格认证 养老 年审 人脸识别">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=70" alt="退休居民在骑兵营社保二区进行待遇领取资格认证" loading="lazy">
+            <span class="tag">待遇认证</span>
+          </div>
+          <div class="card-body">
+            <h3>待遇领取资格认证</h3>
+            <p>全年受理，支持人脸识别自助认证与窗口协助认证，行动不便的老年居民可申请上门服务。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="152">👍 有用 <span>152</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <span class="card-meta">全年受理</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="缴费" data-keywords="基数 调整 申报 灵活就业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="灵活就业人员在骑兵营社保二区咨询缴费基数调整政策" loading="lazy">
+            <span class="tag">缴费查询</span>
+          </div>
+          <div class="card-body">
+            <h3>缴费基数申报与调整</h3>
+            <p>灵活就业人员可在年度申报期内自主选择缴费档次，骑兵营社保二区提供档次对比测算参考。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="65">👍 有用 <span>65</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <span class="card-meta">年度申报期</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="参保" data-keywords="信息变更 姓名 身份证 更正">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=800&q=70" alt="骑兵营社保二区服务台受理参保信息变更申请" loading="lazy">
+            <span class="tag">参保登记</span>
+          </div>
+          <div class="card-body">
+            <h3>参保信息变更更正</h3>
+            <p>姓名、证件号码、联系方式等基础信息有误时，可携带有效证件到骑兵营社保二区申请更正。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="41">👍 有用 <span>41</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <span class="card-meta">材料 2 项</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">办理流程</span>
+        <h2>四步走完骑兵营社保二区办事流程</h2>
+        <p>从预约到办结，每一步都对应明确的责任窗口与时限。建议先在线查询事项材料，再按预约时间到场，减少等待。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>事项查询与预约</h3>
+          <p>通过本页面搜索或致电服务热线，确认所办事项、所需材料与受理时间，并按提示完成预约。</p>
+        </div>
+        <div class="step">
+          <h3>材料准备与核验</h3>
+          <p>准备身份证、户口簿或居住证、劳动合同等原件与复印件，窗口提供免费复印与材料清单核对。</p>
+        </div>
+        <div class="step">
+          <h3>窗口受理与录入</h3>
+          <p>骑兵营社保二区综合窗口受理后录入系统，出具受理回执并告知办结时限与查询方式。</p>
+        </div>
+        <div class="step">
+          <h3>结果反馈与归档</h3>
+          <p>办结后短信通知结果，可现场领取或选择邮寄；办理记录同步归档，便于后续业务衔接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Policy -->
+  <section class="section" id="policy">
+    <div class="container split">
+      <div>
+        <span class="kicker">政策解读</span>
+        <h2>读懂政策，才能用好社保权益</h2>
+        <p>社保政策与每个人的缴费年限、待遇水平密切相关。骑兵营社保二区结合辖区居民常见情况，整理了几条实用解读，帮助大家在办理前把账算明白。</p>
+        <ul class="check-list">
+          <li>缴费年限与待遇水平的关系：累计缴费年限越长、缴费基数越高，退休后待遇总体越高。</li>
+          <li>灵活就业缴费档次的选择：可按自身收入情况在公布档次内自主选择，年度内原则上不随意变更。</li>
+          <li>断缴后的影响与补救：断缴期间不计算缴费年限，符合条件的情形可按当地规定申请补缴。</li>
+          <li>关系转移的时间节点：跨地区就业时应及时申请转移，避免出现账户记录空档期。</li>
+          <li>待遇资格认证的周期：应在规定周期内完成认证，逾期可能影响待遇正常发放。</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.5rem">
+          <button class="btn btn-primary" id="openAuthor" type="button" style="border:0">查看解读作者信息</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=900&q=70" alt="骑兵营社保二区政策解读专员向居民讲解社保缴费与待遇政策" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">服务动态</span>
+        <h2>骑兵营社保二区近期服务资讯</h2>
+        <p>窗口调整、政策更新与便民活动，都会在这里第一时间发布，建议收藏本页以便随时查看。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <div class="news-date"><b>03</b><span>2026.12</span></div>
+          <div>
+            <h3>骑兵营社保二区增设灵活就业缴费自助终端</h3>
+            <p>新增两台自助终端，支持缴费明细查询、证明打印与基数申报指引，高峰时段排队时间明显缩短。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-copy="骑兵营社保二区增设灵活就业缴费自助终端">复制标题</button>
+        </li>
+        <li class="news-item">
+          <div class="news-date"><b>21</b><span>2026.11</span></div>
+          <div>
+            <h3>年度待遇资格认证提醒：请及时完成认证</h3>
+            <p>骑兵营社保二区提醒辖区退休居民，尽快通过自助认证或窗口认证完成本周期待遇资格核验。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-copy="年度待遇资格认证提醒：请及时完成认证">复制标题</button>
+        </li>
+        <li class="news-item">
+          <div class="news-date"><b>08</b><span>2026.11</span></div>
+          <div>
+            <h3>社保关系转移“一次告知”清单正式启用</h3>
+            <p>骑兵营社保二区梳理跨地区转移常见情形，发布一次告知清单，明确材料、时限与查询渠道。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-copy="社保关系转移“一次告知”清单正式启用">复制标题</button>
+        </li>
+        <li class="news-item">
+          <div class="news-date"><b>19</b><span>2026.10</span></div>
+          <div>
+            <h3>上门认证服务覆盖辖区高龄与行动不便居民</h3>
+            <p>针对高龄、残疾等行动不便群体，骑兵营社保二区提供预约上门认证服务，家属可代为预约。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-copy="上门认证服务覆盖辖区高龄与行动不便居民">复制标题</button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于骑兵营社保二区，居民最常问的几件事</h2>
+        <p>点击问题即可展开答案。若仍未解决，可拨打服务热线或到窗口现场咨询。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">首次参保需要带哪些材料？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首次办理居民参保登记，一般需携带本人身份证、户口簿或居住证原件及复印件。如果是灵活就业人员，还需提供就业或经营相关证明。骑兵营社保二区窗口提供材料清单核对与免费复印服务，建议提前电话确认最新要求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">缴费明细可以在哪里查询？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可携带身份证到骑兵营社保二区自助终端或综合窗口查询，也可通过官方线上渠道查看。窗口可出具带章的缴费明细证明，适用于贷款、落户、子女入学等需要证明材料的场景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">跨省就业后社保关系怎么转移？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在新就业地正常参保后，向新参保地提出转移申请即可启动接续流程。骑兵营社保二区可协助准备转移所需材料并跟踪进度，一般约十五个工作日内完成，具体以经办地反馈为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">待遇资格认证可以代办吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。高龄或行动不便居民可由家属代为预约上门认证服务，需提供本人身份证件及家属联系方式。行动方便的居民建议本人到骑兵营社保二区通过人脸识别自助完成，通常几分钟即可办结。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">办理业务需要提前预约吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规业务可现场取号办理，关系转移接续等需要调取异地数据的业务建议提前预约。骑兵营社保二区在每周高峰时段会增开窗口，可致电服务热线确认当前排队情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section alt">
+    <div class="container">
+      <div class="cta-band">
+        <h2>把社保的事，交给懂流程的人</h2>
+        <p>骑兵营社保二区将持续优化服务质量，让参保登记更省心、缴费查询更透明、关系转移更顺畅、待遇认证更便捷。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#services">开始查找业务</a>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈问题与建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>骑兵营社保二区</h4>
+        <p>面向辖区居民的社保综合服务窗口，提供参保登记、缴费查询、关系转移与待遇认证等服务，致力于把政策讲清楚、把流程办顺畅。</p>
+        <p>服务热线：400-800-6210</p>
+      </div>
+      <div>
+        <h4>办事导航</h4>
+        <ul>
+          <li><a href="#services">办事服务</a></li>
+          <li><a href="#process">办理流程</a></li>
+          <li><a href="#policy">政策解读</a></li>
+          <li><a href="#news">服务动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见业务</h4>
+        <ul>
+          <li><a href="#services">参保登记</a></li>
+          <li><a href="#services">缴费查询</a></li>
+          <li><a href="#services">关系转移</a></li>
+          <li><a href="#services">待遇认证</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务时间</h4>
+        <ul>
+          <li>周一至周五 09:00—17:00</li>
+          <li>周六 09:00—12:00</li>
+          <li>法定节假日另行公告</li>
+          <li><a href="#faq">查看常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 骑兵营社保二区 · 便民服务窗口</span>
+      <span>本页面内容用于服务指引，具体办理以窗口当次要求为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">政策解读作者信息</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function () {
+    var isOpen = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      }
+      mainNav.querySelectorAll('a').forEach(function (x) { x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 服务事项搜索与分类筛选 */
+  var grid = document.getElementById('serviceGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var currentCat = 'all';
+  var emptyBox = null;
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (shown === 0) {
+      if (!emptyBox) {
+        emptyBox = document.createElement('div');
+        emptyBox.className = 'empty-state';
+        emptyBox.textContent = '没有找到匹配的办理事项，请更换关键词或选择其他分类。';
+        grid.appendChild(emptyBox);
+      }
+      emptyBox.style.display = '';
+    } else if (emptyBox) {
+      emptyBox.style.display = 'none';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function () {
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function (e) {
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var numSpan = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      var val = liked ? base + 1 : base;
+      numSpan.textContent = val;
+      likeBtn.firstChild.textContent = liked ? '👍 已赞 ' : '👍 有用 ';
+      showToast(liked ? '已标记为有用' : '已取消标记');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该办理事项' : '已取消收藏');
+    }
+  });
+
+  /* 复制标题 */
+  document.querySelectorAll('.copy-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy') || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast('标题已复制到剪贴板');
+        }).catch(function () {
+          showToast('复制失败，请手动选择文字');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗：作者信息 & 反馈 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html) {
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal() {
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function (e) {
+    if (e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  document.getElementById('openAuthor').addEventListener('click', function () {
+    openModal('政策解读作者信息',
+      '<p><strong>解读团队：</strong>骑兵营社保二区政策解读小组</p>' +
+      '<p><strong>业务方向：</strong>居民参保、灵活就业缴费、关系转移接续与待遇资格认证。</p>' +
+      '<p><strong>更新说明：</strong>本页政策要点整理于 2026 年 12 月，内容围绕常见办理场景，具体执行以窗口当次答复为准。</p>' +
+      '<p><strong>咨询方式：</strong>服务热线 400-800-6210，工作日 09:00—17:00 接听。</p>');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function () {
+    openModal('反馈问题与建议',
+      '<p>如果你在办理过程中遇到流程不清、材料不明或服务体验问题，欢迎通过以下方式反馈，我们会在两个工作日内回应。</p>' +
+      '<p><strong>服务热线：</strong>400-800-6210</p>' +
+      '<p><strong>现场反馈：</strong>骑兵营社保二区综合窗口意见箱</p>' +
+      '<p>反馈时请尽量说明事项名称、办理时间与窗口编号，便于我们更快核实处理。</p>');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 400) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
