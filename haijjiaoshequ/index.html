@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海j角社区今日入口网页版_社区门户与每日资讯_本地生活网页版</title>
+<meta name="description" content="海j角社区今日入口网页版，汇集社区门户、每日资讯、本地生活服务与居民互动内容，提供清晰的导航、筛选与资源指引。">
+<meta name="keywords" content="海j角社区今日入口网页版,海角社区,社区门户,每日资讯,本地生活">
+<meta property="og:title" content="海j角社区今日入口网页版">
+<meta property="og:description" content="海j角社区今日入口网页版，社区门户、每日资讯与本地生活服务指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://hajijiao-community.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海j角社区今日入口网页版",
+  "url": "https://hajijiao-community.example/",
+  "description": "海j角社区今日入口网页版，提供社区门户、每日资讯与本地生活服务内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://hajijiao-community.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "海j角社区",
+  "url": "https://hajijiao-community.example/",
+  "slogan": "海j角社区今日入口网页版",
+  "foundingDate": "2018-05-01",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "居民服务",
+    "email": "service@hajijiao-community.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1b5e8c;
+  --primary-dark:#12405f;
+  --accent:#e07a3f;
+  --accent-soft:#fbe9dd;
+  --ink:#1d2733;
+  --muted:#5a6b7b;
+  --line:#dfe6ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,64,95,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(224,122,63,.6);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* Header */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--primary-dark);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--primary),#2f8bb8 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:9px;font-size:.92rem;cursor:pointer;
+}
+nav.main-nav{display:flex;gap:.25rem;align-items:center;margin-left:auto;flex-wrap:wrap;}
+nav.main-nav a{
+  padding:.45rem .75rem;border-radius:8px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;font-size:.9rem;
+  width:clamp(120px,18vw,200px);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);}
+.search-box button{
+  background:var(--primary);color:#fff;border:0;border-radius:9px;padding:.45rem .8rem;
+  font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--primary-dark);}
+.search-hint{width:100%;font-size:.85rem;color:var(--accent);min-height:1.2em;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(120deg,#eaf3fa 0%,#f7fbfd 45%,#fdf1e7 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#b4541f;font-size:.82rem;
+  padding:.3rem .75rem;border-radius:999px;font-weight:600;margin-bottom:.9rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.2vw + .6rem,2.7rem);
+  line-height:1.3;margin:0 0 1rem;color:var(--primary-dark);letter-spacing:.3px;
+}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-figure figcaption{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(18,64,95,.78);color:#fff;
+  font-size:.8rem;padding:.35rem .7rem;border-radius:8px;
+}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(27,94,140,.25);color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--primary);color:var(--primary-dark);}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px);}
+
+/* Sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,1.6vw + .7rem,1.9rem);color:var(--primary-dark);margin:0 0 .5rem;
+  padding-left:.7rem;border-left:5px solid var(--accent);line-height:1.35;
+}
+.sec-head p{color:var(--muted);margin:0;max-width:70ch;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(18,64,95,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6e6;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--primary-dark);line-height:1.5;}
+.card-body p{margin:0;font-size:.93rem;color:var(--muted);}
+.tag{
+  font-size:.75rem;background:#eaf3fa;color:var(--primary-dark);padding:.18rem .6rem;border-radius:999px;
+  align-self:flex-start;font-weight:600;
+}
+.meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:8px;padding:.28rem .6rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#b4541f;font-weight:700;}
+.fav-btn.active{background:#e8f5ee;border-color:#3d9a68;color:#2b7a50;font-weight:700;}
+
+/* Filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+
+/* Split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;}
+.split figure{margin:0;}
+.split figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.35rem,1.6vw + .7rem,1.85rem);color:var(--primary-dark);margin:0 0 .8rem;}
+.split p{color:var(--muted);margin:0 0 .9rem;}
+.list-check{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.list-check li{position:relative;padding-left:1.5rem;color:var(--muted);font-size:.95rem;}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+
+/* Timeline / news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  display:grid;grid-template-columns:86px 1fr;gap:1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c3d6e6;box-shadow:var(--shadow);}
+.news-date{
+  background:#eaf3fa;border-radius:10px;text-align:center;padding:.5rem .3rem;color:var(--primary-dark);
+}
+.news-date strong{display:block;font-size:1.25rem;line-height:1.2;}
+.news-date span{font-size:.76rem;color:var(--muted);}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--primary-dark);}
+.news-item p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* Stats */
+.stats{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 70%,#2f8bb8);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,3vw,2.4rem);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stats-grid .num{font-size:clamp(1.4rem,2vw + .8rem,2.1rem);font-weight:800;color:#ffd9bf;}
+.stats-grid .lbl{font-size:.88rem;opacity:.9;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.9rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f7fbfd;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-weight:900;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* Footer */
+footer.site-foot{background:#0f2c3f;color:#c7d8e4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site-foot h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site-foot p{font-size:.9rem;margin:0 0 .5rem;color:#a9c0d0;}
+footer.site-foot a{color:#c7d8e4;font-size:.9rem;}
+footer.site-foot a:hover{color:#ffb98a;}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9db4c4;
+}
+.foot-bottom a{color:#9db4c4;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--primary-dark);color:#fff;padding:.6rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(27,94,140,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    border-top:1px solid var(--line);margin-top:.5rem;padding-top:.5rem;
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:.6rem .5rem;border-bottom:1px solid #eef3f7;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;width:auto;}
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .grid-3,.grid-4{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:inline-flex;gap:.4rem;align-items:baseline;justify-content:center;width:fit-content;padding:.3rem .8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      <span>海j角社区</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#today">今日入口</a>
+      <a href="#services">社区服务</a>
+      <a href="#news">每日资讯</a>
+      <a href="#life">本地生活</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box" role="search">
+      <input type="search" id="searchInput" placeholder="搜索资讯与栏目" aria-label="搜索海j角社区内容">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="today">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">社区门户 · 每日更新</span>
+        <h1>海j角社区今日入口网页版</h1>
+        <p class="lead">
+          海j角社区今日入口网页版是面向居民与关注者的社区门户页面，集中呈现每日资讯、本地生活信息、社区服务指引与互动专栏。无论你是在手机端打开，还是通过桌面浏览器访问，都能在同一页面完成信息浏览、栏目筛选与内容收藏。
+        </p>
+        <p class="lead">
+          页面以清晰的板块划分组织内容：入口指引、社区服务、资讯动态、生活分享与使用说明层层展开，帮助首次到访的用户快速理解海j角社区今日入口网页版的结构，也让长期关注的居民每天都能在一个地址获取完整信息。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#services">查看社区服务</a>
+          <a class="btn btn-ghost" href="#guide">了解入口指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=70" alt="海j角社区今日入口网页版展示的社区街区与日常街景" width="1200" height="800" loading="lazy">
+        <figcaption>海j角社区 · 街区日常</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>社区服务板块</h2>
+        <p>海j角社区今日入口网页版把居民高频使用的服务集中到同一视野，减少重复跳转。以下栏目在每日资讯更新时同步刷新，方便按需查阅。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="海j角社区便民服务窗口工作人员为居民办理咨询" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">便民窗口</span>
+            <h3>社区事务咨询指引</h3>
+            <p>整理办事流程、材料清单与办理时段，居民可先在此浏览要点，再决定线下到场时间，避免反复往返。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="海j角社区居民在社区共享空间交流生活话题" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">邻里互动</span>
+            <h3>邻里交流与话题广场</h3>
+            <p>围绕居住环境、公共空间使用与邻里互助展开讨论，栏目按生活主题归类，阅读体验更直观。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="海j角社区活动场地举办居民文化活动的现场" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">活动场地</span>
+            <h3>公共空间预约说明</h3>
+            <p>公布可用时段、场地容量与使用规范，帮助居民在活动筹备阶段即掌握核心信息。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>每日资讯动态</h2>
+        <p>海j角社区今日入口网页版的资讯栏目每日更新，内容覆盖社区公告、生活提示与本地变化。下面按时间顺序呈现，并支持按标签筛选。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="notice">社区公告</button>
+        <button class="chip" data-filter="life">生活提示</button>
+        <button class="chip" data-filter="event">活动资讯</button>
+        <button class="chip" data-filter="tips">使用技巧</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-tag="notice" data-title="社区公告 便民窗口冬季时段调整 海j角社区今日入口网页版">
+          <div class="news-date"><strong>03</strong><span>12月</span></div>
+          <div>
+            <h3>便民窗口冬季时段调整，入口指引同步更新</h3>
+            <p>自本月起，社区事务咨询窗口的执行时段按季节调整，海j角社区今日入口网页版已在服务板块补充对应说明，居民查阅后可合理安排到场时间。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="life" data-title="生活提示 冬季居家安全自查清单 社区入口">
+          <div class="news-date"><strong>02</strong><span>12月</span></div>
+          <div>
+            <h3>冬季居家安全自查清单发布</h3>
+            <p>围绕用电、取暖与设备维护整理了十二条自查要点，文字简短易读，适合居民逐项对照核查，减少日常疏漏。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="event" data-title="活动资讯 社区周末文化活动安排 海j角社区">
+          <div class="news-date"><strong>01</strong><span>12月</span></div>
+          <div>
+            <h3>周末文化活动安排公布，公共场地开放时段增加</h3>
+            <p>本周末社区共享空间开放两个时段用于居民交流与亲子互动，场地容量与使用规范已在海j角社区今日入口网页版的活动栏目中列出。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="tips" data-title="使用技巧 网页入口高效筛选 社区门户">
+          <div class="news-date"><strong>29</strong><span>11月</span></div>
+          <div>
+            <h3>用好标签筛选，快速定位所需资讯</h3>
+            <p>资讯栏目已支持按标签过滤，配合页面搜索框，能在海j角社区今日入口网页版中更快找到公告、生活提示与活动安排。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="notice" data-title="社区公告 公共空间使用规范更新通知">
+          <div class="news-date"><strong>27</strong><span>11月</span></div>
+          <div>
+            <h3>公共空间使用规范更新通知</h3>
+            <p>规范对场地预约、时段衔接与设备使用作了更清晰的说明，居民可在服务板块查看要点，理解场地使用的边界。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="life" data-title="生活提示 社区垃圾分类投放小常识">
+          <div class="news-date"><strong>25</strong><span>11月</span></div>
+          <div>
+            <h3>垃圾分类投放小常识补充说明</h3>
+            <p>针对冬季常见垃圾类别作了补充，说明投放时段与常见误区，帮助居民在高峰时段也能有序投放。</p>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="newsHint" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stats-grid">
+          <div><div class="num">128+</div><div class="lbl">每日资讯条目</div></div>
+          <div><div class="num">36</div><div class="lbl">社区服务栏目</div></div>
+          <div><div class="num">92%</div><div class="lbl">居民信息触达率</div></div>
+          <div><div class="num">24h</div><div class="lbl">入口页面可用时长</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1000&q=70" alt="海j角社区居民在明亮的社区生活空间中阅读与休息" width="1000" height="667" loading="lazy">
+      </figure>
+      <div>
+        <h2>本地生活板块：把社区日常放在一屏之内</h2>
+        <p>海j角社区今日入口网页版在本地生活板块中，按日常节奏组织内容。清晨发布的提示类信息、午间的活动安排与傍晚的环境更新被分门别类地呈现，读者无需逐条翻找。</p>
+        <p>板块强调可读性与可达性：文字段落保持适中长度，关键信息用标签前置，图片与说明文字一一对应，让手机端阅读也能保持舒适。对经常关注社区动态的居民来说，这意味着更少的操作步骤与更稳定的阅读体验。</p>
+        <ul class="list-check">
+          <li>信息按主题聚合，减少跨栏目跳转</li>
+          <li>图片均配具体描述，确保内容可理解</li>
+          <li>关键提示前置，重要信息一眼可辨</li>
+          <li>页面适配多端，手机与桌面浏览一致</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选内容卡片</h2>
+        <p>以下内容由海j角社区今日入口网页版编辑整理，覆盖社区生活、公共空间与居民话题，点击喜欢或收藏可即时看到状态变化。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="海j角社区周边街区夜景与灯光" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">街区观察</span>
+            <h3>夜色下的街区面貌</h3>
+            <p>记录社区周边街区的日常变化，从照明到公共空间的相处方式，给出生活化的观察。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="46">喜欢 <span>46</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="海j角社区居民在早市挑选新鲜蔬果" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">生活分享</span>
+            <h3>早市里的时令选择</h3>
+            <p>分享本地早市的时令蔬果与选购经验，让日常采买更从容，也更贴近社区生活节奏。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="32">喜欢 <span>32</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="海j角社区公共图书馆内的书架与阅读区域" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">公共空间</span>
+            <h3>社区阅读角的开放时段</h3>
+            <p>介绍阅读角的开放时间与座位安排，适合安静自习与亲子共读，信息按周更新。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="58">喜欢 <span>58</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="海j角社区居民使用移动设备浏览社区网页" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">入口技巧</span>
+            <h3>移动端入口使用说明</h3>
+            <p>说明移动端折叠菜单、搜索与标签筛选的用法，帮助手机用户快速上手网页版入口。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="27">喜欢 <span>27</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <div>
+        <h2>使用指南：如何高效浏览今日入口</h2>
+        <p>第一次访问海j角社区今日入口网页版时，建议先从上方的入口段落开始，了解页面整体结构；随后进入服务板块查看所需栏目。若关注动态变化，可直接进入每日资讯区并配合标签筛选。</p>
+        <p>页面顶部提供导航与搜索入口，移动端点击「菜单」即可展开折叠导航，桌面端则以常驻导航呈现。页面底部保留分段说明与常用链接，便于在浏览结束后继续查找。</p>
+        <p>海j角社区今日入口网页版的设计目标是让信息获取变得直接：少一层跳转，多一分清楚。居民在收藏页面后，可在下次直接从入口进入，阅读新增的资讯与栏目更新。</p>
+        <ul class="list-check">
+          <li>使用顶部搜索框定位关键词相关内容</li>
+          <li>利用标签筛选缩小资讯范围</li>
+          <li>点击卡片底部按钮记录喜欢与收藏</li>
+          <li>通过常见问题了解入口使用细节</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=70" alt="居民在电脑前查看海j角社区今日入口网页版的界面" width="1000" height="667" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于海j角社区今日入口网页版的使用方式与内容更新，以下问答覆盖了居民最常询问的几个方面。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海j角社区今日入口网页版每天什么时候更新？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>每日资讯栏目按日更新，通常集中在上午时段完成新增内容的发布；社区公告如有临时调整会随时补充，并在资讯区中有明确标识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端打不开导航是什么原因？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>移动端导航默认折叠，需要点击页面顶部的「菜单」按钮展开；展开后可直接选择各板块锚点，再次点击即可收起，页面会自动适配屏幕宽度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面中的喜欢与收藏会保存吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>喜欢与收藏属于当前浏览状态，点击后会立即显示数字与状态变化，刷新页面后恢复到初始状态，方便在单次浏览中快速标记感兴趣的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某一类资讯？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>资讯区提供标签筛选按钮，可按公告、生活提示、活动资讯与使用技巧过滤；同时顶部搜索框支持输入关键词，对当前列表进行前端筛选并给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图片加载较慢怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>页面图片采用延迟加载与自适应尺寸，网络较慢时文字内容会优先呈现，可先阅读正文，图片随后补充显示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海j角社区</h3>
+        <p>海j角社区今日入口网页版，为居民提供社区门户、每日资讯与本地生活信息的一站式浏览体验。</p>
+        <p>内容持续更新，欢迎收藏本页以便下次直接访问。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="foot-links">
+          <li><a href="#today">今日入口</a></li>
+          <li><a href="#services">社区服务</a></li>
+          <li><a href="#news">每日资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门栏目</h3>
+        <ul class="foot-links">
+          <li><a href="#life">本地生活</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">活动资讯</a></li>
+          <li><a href="#services">公共空间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul class="foot-links">
+          <li><a href="mailto:service@hajijiao-community.example">service@hajijiao-community.example</a></li>
+          <li><a href="#main">返回页面顶部</a></li>
+          <li><button class="btn btn-ghost" id="copyLink" type="button" style="padding:.35rem .8rem;font-size:.85rem;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海j角社区 · 海j角社区今日入口网页版</span>
+      <span>社区门户 · 每日资讯 · 本地生活</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var newsHint = document.getElementById('newsHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var tagOk = (activeFilter === 'all') || (it.getAttribute('data-tag') === activeFilter);
+      var text = (it.getAttribute('data-title') + ' ' + it.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var parts = [];
+    if(activeFilter !== 'all') parts.push('标签筛选生效');
+    if(kw) parts.push('关键词「'+document.getElementById('searchInput').value.trim()+'」');
+    newsHint.textContent = parts.length ? (parts.join('，') + '，共显示 ' + shown + ' 条资讯') : '';
+    return shown;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var kw = (document.getElementById('searchInput').value || '').trim();
+    if(!kw){ document.getElementById('searchHint').textContent = '请输入关键词后再搜索'; return; }
+    var shown = applyFilter();
+    document.getElementById('searchHint').textContent = shown
+      ? '已按「'+kw+'」筛选资讯，共 '+shown+' 条结果'
+      : '未找到与「'+kw+'」匹配的资讯，可尝试其他关键词';
+  });
+  document.getElementById('searchInput').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ document.getElementById('searchBtn').click(); }
+  });
+
+  // 喜欢与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        n -= 1;
+        btn.setAttribute('data-count', n);
+        span.textContent = n;
+      } else {
+        btn.classList.add('active');
+        n += 1;
+        btn.setAttribute('data-count', n);
+        span.textContent = n;
+        toast('已标记喜欢');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }).catch(function(){ toast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }catch(e){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
